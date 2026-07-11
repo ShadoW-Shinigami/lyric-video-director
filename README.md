@@ -20,7 +20,7 @@ Copy or clone this repository into your Hermes profile's skills directory:
 
 ```bash
 mkdir -p ~/.hermes/profiles/<profile>/skills/creative
-git clone https://github.com/Shad0WShinigamI/lyric-video-director.git \
+git clone https://github.com/ShadoW-Shinigami/lyric-video-director.git \
   ~/.hermes/profiles/<profile>/skills/creative/lyric-video-director
 ```
 
