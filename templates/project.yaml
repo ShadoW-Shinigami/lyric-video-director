@@ -1,0 +1,90 @@
+project:
+  title: ""
+  artist: ""
+  source_audio: ""
+  duration_seconds: null
+  aspect_ratio: "16:9"
+  resolution: "1920x1080"
+  fps: 30
+  platform: "general-master"
+  language: ""
+  lyric_policy: "verbatim"
+  typography_mode: "adaptive"
+  retry_budget:
+    image_per_shot: 2
+    video_per_shot: 2
+
+visual_bible:
+  concept:
+    logline: ""
+    emotional_arc: ""
+  palette:
+    primary: []
+    accents: []
+    forbidden: []
+  materials:
+    world: []
+    text: ""
+  composition:
+    perspective: ""
+    safe_margin_percent: 8
+    maximum_lyric_lines: 2
+    lyric_quiet_zone: true
+  typography:
+    personality: ""
+    case: "as-written"
+    hierarchy: ""
+  motion:
+    baseline: ""
+    impact: ""
+    prohibited: []
+  camera:
+    movement: []
+    prohibited: []
+  transitions:
+    family: []
+  recurring_motifs: []
+
+analysis:
+  exact_duration_seconds: null
+  sample_rate: null
+  channels: null
+  tempo_bpm: null
+  tempo_confidence: null
+  sections: []
+  notes: []
+
+timeline:
+  - id: "shot_001"
+    start_seconds: 0.0
+    end_seconds: null
+    type: "intro|lyric|overlap|instrumental|transition|outro"
+    voice: null
+    text_canonical: null
+    text_display: null
+    timing_source: "user|audio-assisted|manual"
+    timing_confidence: null
+    musical_event: ""
+    energy_start: null
+    energy_peak: null
+    energy_end: null
+    visual_purpose: ""
+    composition: ""
+    typography_mode: "adaptive|generative|hybrid|none"
+    reveal_grammar: ""
+    internal_cues: []
+    transition_in: ""
+    transition_out: ""
+    image_asset: null
+    video_asset: null
+    qc:
+      image_text_pass: null
+      sampled_video_text_pass: null
+      mobile_legibility_pass: null
+      notes: []
+
+exports:
+  master:
+    path: "output/final-master.mp4"
+    audio_source: "original"
+  alternates: []

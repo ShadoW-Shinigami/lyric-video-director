@@ -1,0 +1,47 @@
+{
+  "duration_seconds": 30.0,
+  "timeline": [
+    {
+      "id": "shot_001",
+      "start_seconds": 0.0,
+      "end_seconds": 5.0,
+      "type": "lyric",
+      "text_canonical": "Twinkle twinkle little star"
+    },
+    {
+      "id": "shot_002",
+      "start_seconds": 5.0,
+      "end_seconds": 10.0,
+      "type": "lyric",
+      "text_canonical": "How I wonder what you are"
+    },
+    {
+      "id": "shot_003",
+      "start_seconds": 10.0,
+      "end_seconds": 13.0,
+      "type": "instrumental",
+      "text_canonical": null
+    },
+    {
+      "id": "shot_004",
+      "start_seconds": 13.0,
+      "end_seconds": 18.0,
+      "type": "lyric",
+      "text_canonical": "Bright above the sky so high"
+    },
+    {
+      "id": "shot_005",
+      "start_seconds": 18.0,
+      "end_seconds": 23.0,
+      "type": "lyric",
+      "text_canonical": "Like a diamond in the sky"
+    },
+    {
+      "id": "shot_006",
+      "start_seconds": 23.0,
+      "end_seconds": 30.0,
+      "type": "outro",
+      "text_canonical": null
+    }
+  ]
+}
